@@ -1,5 +1,5 @@
 # Daily Job Matches & ATS Tailored Applications
-**Generated:** 2026-12-01 03:49:30  
+**Generated:** 2026-12-02 11:46:31  
 **Profile:** Robert Warren | B2B SaaS Technical Support, Integration & Product Analyst -> Solutions Engineering  
 **Filtering:** 5-Pillar DNA Rubric (+20 each) | Anti-Helpdesk / Anti-AD / Anti-Hardware Trap Penalties (-50 each)  
 **Policy:** Fresh Matches Only (Unreported) | Max 2 Roles Per Company Cap  
@@ -25,5 +25,3 @@
 | 2026-11-29 | **Keeper Security** | [Implementation Engineer](https://weworkremotely.com/remote-jobs/keeper-security-implementation-engineer) | Remote (US) | **60/100** | Not specified | [Resume](outputs/resumes/Keeper_Security_Implementation_Engineer_resume.pdf) · [Email](outputs/emails/Keeper_Security_Implementation_Engineer_cold_email.md) |
 | 2026-11-29 | **Keeper Security** | [Implementation Specialist](https://weworkremotely.com/remote-jobs/keeper-security-implementation-specialist) | Remote (US) | **60/100** | Not specified | [Resume](outputs/resumes/Keeper_Security_Implementation_Specialist_resume.pdf) · [Email](outputs/emails/Keeper_Security_Implementation_Specialist_cold_email.md) |
 | 2026-11-25 | **Samsara** | [Solutions Integration Engineer II](https://www.samsara.com/company/careers/roles/8412267?gh_jid=8412267) | Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX | **80/100** | $73,780 — $111,600 USD | [Resume](outputs/resumes/Samsara_Solutions_Integration_Engineer_II_resume.pdf) · [Email](outputs/emails/Samsara_Solutions_Integration_Engineer_II_cold_email.md) |
-| 2026-11-24 | **Tines** | [Technical Support Engineer I](https://weworkremotely.com/remote-jobs/tines-technical-support-engineer-i) | Remote (US) | **100/100** | $85,000 – $95,000 per year | [Resume](outputs/resumes/Tines_Technical_Support_Engineer_I_resume.pdf) · [Email](outputs/emails/Tines_Technical_Support_Engineer_I_cold_email.md) |
-| 2026-11-24 | **Supabase** | [Billing Support Specialist](https://jobs.ashbyhq.com/supabase/8999613e-cbca-4a00-9516-09681a46749e) | Remote, Global | **60/100** | Not specified | [Resume](outputs/resumes/Supabase_Billing_Support_Specialist_resume.pdf) · [Email](outputs/emails/Supabase_Billing_Support_Specialist_cold_email.md) |
