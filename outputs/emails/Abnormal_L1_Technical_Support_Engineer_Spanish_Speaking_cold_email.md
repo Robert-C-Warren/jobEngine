@@ -2,7 +2,7 @@
 
 **To:** Hiring Manager / Technical Talent Acquisition at Abnormal  
 **Subject:** Application & Introduction: Robert Warren – L1 Technical Support Engineer (Spanish-Speaking)  
-**Direct Application Link:** [Abnormal Job Posting](https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking)  
+**Direct Application Link:** [Abnormal Job Posting](https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs)  
 **Target Location:** Remote (US)  
 **ATS Relevance Match:** 80.0/100  
 

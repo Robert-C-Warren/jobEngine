@@ -2,7 +2,7 @@
 
 **To:** Hiring Manager / Technical Talent Acquisition at TTEC Digital  
 **Subject:** Application & Introduction: Robert Warren – Microsoft Business Applications Support Engineer  
-**Direct Application Link:** [TTEC Digital Job Posting](https://weworkremotely.com/remote-jobs/ttec-digital-microsoft-business-applications-support-engineer)  
+**Direct Application Link:** [TTEC Digital Job Posting](https://weworkremotely.com/remote-jobs/ttec-digital-microsoft-business-applications-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs)  
 **Target Location:** Remote (US)  
 **ATS Relevance Match:** 60.0/100  
 
