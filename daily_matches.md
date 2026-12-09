@@ -1,5 +1,5 @@
 # Daily Job Matches & ATS Tailored Applications
-**Generated:** 2026-12-08 02:57:28  
+**Generated:** 2026-12-09 00:02:42  
 **Profile:** Robert Warren | B2B SaaS Technical Support, Integration & Product Analyst -> Solutions Engineering  
 **Filtering:** 5-Pillar DNA Rubric (+20 each) | Anti-Helpdesk / Anti-AD / Anti-Hardware Trap Penalties (-50 each)  
 **Policy:** Fresh Matches Only (Unreported) | Max 2 Roles Per Company Cap  
@@ -10,20 +10,11 @@
 
 | Rank | Company | Title | Location | Score | Salary Range | Tailored Assets |
 | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
-| 1 | **Intermedia** | [Implementation Engineer - Contract](https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670) | US Only | **80/100** | Not specified | [Tailored PDF Resume](outputs/resumes/Intermedia_Implementation_Engineer_Contract_resume.pdf) · [Cold Email](outputs/emails/Intermedia_Implementation_Engineer_Contract_cold_email.md) |
+| - | *No fresh unreported matches found today (>= 60)* | - | - | - | - | - |
 
 ---
 
 ## Detailed Role Breakdowns & Match Justifications
-
-### 1. Implementation Engineer - Contract – Intermedia
-- **Direct Application URL:** [https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670](https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670)
-- **Location:** US Only
-- **Compensation:** Not specified
-- **ATS Relevance Score:** **80 / 100**
-- **Match Justification:** DNA 2: Root-Cause Analysis & Log Triage (troubleshooting) (+20) | DNA 3: Database & SQL Interaction (sql) (+20) | DNA 4: Engineering & QA Escalation (Tier 2/3) (escalation) (+20) | DNA 5: Technical Stack (APIs, JSON, Webhooks, Cloud) (api, apis, json, webhooks) (+20) | Location: US Remote Eligible
-- **Tailored PDF Resume:** [outputs/resumes/Intermedia_Implementation_Engineer_Contract_resume.pdf](outputs/resumes/Intermedia_Implementation_Engineer_Contract_resume.pdf)
-- **Cold Outreach Email:** [outputs/emails/Intermedia_Implementation_Engineer_Contract_cold_email.md](outputs/emails/Intermedia_Implementation_Engineer_Contract_cold_email.md)
 
 ---
 
@@ -31,6 +22,7 @@
 
 | Date Reported | Company | Title | Location | Score | Compensation | Tailored Assets |
 | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
+| 2026-12-08 | **Intermedia** | [Implementation Engineer - Contract](https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670) | US Only | **80/100** | Not specified | [Resume](outputs/resumes/Intermedia_Implementation_Engineer_Contract_resume.pdf) · [Email](outputs/emails/Intermedia_Implementation_Engineer_Contract_cold_email.md) |
 | 2026-12-06 | **Keeper Security** | [Implementation Engineer](https://weworkremotely.com/remote-jobs/keeper-security-implementation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Remote (US) | **60/100** | Not specified | [Resume](outputs/resumes/Keeper_Security_Implementation_Engineer_resume.pdf) · [Email](outputs/emails/Keeper_Security_Implementation_Engineer_cold_email.md) |
 | 2026-12-05 | **Keeper Security** | [Bilingual Systems Support Engineer, Spanish (Wednesday - Sunday)](https://weworkremotely.com/remote-jobs/keeper-security-bilingual-systems-support-engineer-spanish-wednesday-sunday?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Remote (US) | **80/100** | Not specified | [Resume](outputs/resumes/Keeper_Security_Bilingual_Systems_Support_Engineer_Spanish_Wednesday_Sunday_resume.pdf) · [Email](outputs/emails/Keeper_Security_Bilingual_Systems_Support_Engineer_Spanish_Wednesday_Sunday_cold_email.md) |
 | 2026-12-05 | **Abnormal** | [L1 Technical Support Engineer (Spanish-Speaking)](https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Remote (US) | **80/100** | $31.25 — $44.96 USD | [Resume](outputs/resumes/Abnormal_L1_Technical_Support_Engineer_Spanish_Speaking_resume.pdf) · [Email](outputs/emails/Abnormal_L1_Technical_Support_Engineer_Spanish_Speaking_cold_email.md) |
