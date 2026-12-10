@@ -1,5 +1,5 @@
 # Daily Job Matches & ATS Tailored Applications
-**Generated:** 2026-12-09 00:02:42  
+**Generated:** 2026-12-10 04:05:24  
 **Profile:** Robert Warren | B2B SaaS Technical Support, Integration & Product Analyst -> Solutions Engineering  
 **Filtering:** 5-Pillar DNA Rubric (+20 each) | Anti-Helpdesk / Anti-AD / Anti-Hardware Trap Penalties (-50 each)  
 **Policy:** Fresh Matches Only (Unreported) | Max 2 Roles Per Company Cap  
@@ -10,11 +10,30 @@
 
 | Rank | Company | Title | Location | Score | Salary Range | Tailored Assets |
 | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
-| - | *No fresh unreported matches found today (>= 60)* | - | - | - | - | - |
+| 1 | **BeyondTrust** | [Technical Support Engineer](https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Remote (US) | **60/100** | Not specified | [Tailored PDF Resume](outputs/resumes/BeyondTrust_Technical_Support_Engineer_resume.pdf) · [Cold Email](outputs/emails/BeyondTrust_Technical_Support_Engineer_cold_email.md) |
+| 2 | **Customer.io** | [Technical Support Engineer, Canada](https://weworkremotely.com/remote-jobs/customer-io-technical-support-engineer-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Remote (US) | **60/100** | $70,000 USD | [Tailored PDF Resume](outputs/resumes/Customerio_Technical_Support_Engineer_Canada_resume.pdf) · [Cold Email](outputs/emails/Customerio_Technical_Support_Engineer_Canada_cold_email.md) |
 
 ---
 
 ## Detailed Role Breakdowns & Match Justifications
+
+### 1. Technical Support Engineer – BeyondTrust
+- **Direct Application URL:** [https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs](https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs)
+- **Location:** Remote (US)
+- **Compensation:** Not specified
+- **ATS Relevance Score:** **60 / 100**
+- **Match Justification:** DNA 1: B2B SaaS / Enterprise Software (saas, enterprise software) (+20) | DNA 2: Root-Cause Analysis & Log Triage (troubleshooting) (+20) | DNA 4: Engineering & QA Escalation (Tier 2/3) (product team) (+20) | Location: US Remote Eligible
+- **Tailored PDF Resume:** [outputs/resumes/BeyondTrust_Technical_Support_Engineer_resume.pdf](outputs/resumes/BeyondTrust_Technical_Support_Engineer_resume.pdf)
+- **Cold Outreach Email:** [outputs/emails/BeyondTrust_Technical_Support_Engineer_cold_email.md](outputs/emails/BeyondTrust_Technical_Support_Engineer_cold_email.md)
+
+### 2. Technical Support Engineer, Canada – Customer.io
+- **Direct Application URL:** [https://weworkremotely.com/remote-jobs/customer-io-technical-support-engineer-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs](https://weworkremotely.com/remote-jobs/customer-io-technical-support-engineer-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs)
+- **Location:** Remote (US)
+- **Compensation:** $70,000 USD
+- **ATS Relevance Score:** **60 / 100**
+- **Match Justification:** DNA 1: B2B SaaS / Enterprise Software (saas) (+20) | DNA 2: Root-Cause Analysis & Log Triage (troubleshooting) (+20) | DNA 5: Technical Stack (APIs, JSON, Webhooks, Cloud) (apis) (+20) | Location: US Remote Eligible
+- **Tailored PDF Resume:** [outputs/resumes/Customerio_Technical_Support_Engineer_Canada_resume.pdf](outputs/resumes/Customerio_Technical_Support_Engineer_Canada_resume.pdf)
+- **Cold Outreach Email:** [outputs/emails/Customerio_Technical_Support_Engineer_Canada_cold_email.md](outputs/emails/Customerio_Technical_Support_Engineer_Canada_cold_email.md)
 
 ---
 
