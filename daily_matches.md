@@ -1,5 +1,5 @@
 # Daily Job Matches & ATS Tailored Applications
-**Generated:** 2026-12-25 19:17:41  
+**Generated:** 2026-12-26 18:02:26  
 **Profile:** Robert Warren | B2B SaaS Technical Support, Integration & Product Analyst -> Solutions Engineering  
 **Filtering:** 5-Pillar DNA Rubric (+20 each) | Anti-Helpdesk / Anti-AD / Anti-Hardware Trap Penalties (-50 each)  
 **Policy:** Fresh Matches Only (Unreported) | Max 2 Roles Per Company Cap  
@@ -10,20 +10,11 @@
 
 | Rank | Company | Title | Location | Score | Salary Range | Tailored Assets |
 | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
-| 1 | **Vendavo** | [Technical Support Engineer II – Channel Data Management (CDM)](https://jobicy.com/jobs/171505-technical-support-engineer-ii-channel-data-management-cdm) | USA | **80/100** | Not specified | [Tailored PDF Resume](outputs/resumes/Vendavo_Technical_Support_Engineer_II_Channel_Data_Management_CDM_resume.pdf) · [Cold Email](outputs/emails/Vendavo_Technical_Support_Engineer_II_Channel_Data_Management_CDM_cold_email.md) |
+| - | *No fresh unreported matches found today (>= 60)* | - | - | - | - | - |
 
 ---
 
 ## Detailed Role Breakdowns & Match Justifications
-
-### 1. Technical Support Engineer II – Channel Data Management (CDM) – Vendavo
-- **Direct Application URL:** [https://jobicy.com/jobs/171505-technical-support-engineer-ii-channel-data-management-cdm](https://jobicy.com/jobs/171505-technical-support-engineer-ii-channel-data-management-cdm)
-- **Location:** USA
-- **Compensation:** Not specified
-- **ATS Relevance Score:** **80 / 100**
-- **Match Justification:** DNA 1: B2B SaaS / Enterprise Software (saas, b2b) (+20) | DNA 3: Database & SQL Interaction (sql, sql server, queries) (+20) | DNA 4: Engineering & QA Escalation (Tier 2/3) (tier 2, escalation) (+20) | DNA 5: Technical Stack (APIs, JSON, Webhooks, Cloud) (python, powershell) (+20) | Location: US Remote Eligible
-- **Tailored PDF Resume:** [outputs/resumes/Vendavo_Technical_Support_Engineer_II_Channel_Data_Management_CDM_resume.pdf](outputs/resumes/Vendavo_Technical_Support_Engineer_II_Channel_Data_Management_CDM_resume.pdf)
-- **Cold Outreach Email:** [outputs/emails/Vendavo_Technical_Support_Engineer_II_Channel_Data_Management_CDM_cold_email.md](outputs/emails/Vendavo_Technical_Support_Engineer_II_Channel_Data_Management_CDM_cold_email.md)
 
 ---
 
@@ -31,6 +22,7 @@
 
 | Date Reported | Company | Title | Location | Score | Compensation | Tailored Assets |
 | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
+| 2026-12-25 | **Vendavo** | [Technical Support Engineer II – Channel Data Management (CDM)](https://jobicy.com/jobs/171505-technical-support-engineer-ii-channel-data-management-cdm) | USA | **80/100** | Not specified | [Resume](outputs/resumes/Vendavo_Technical_Support_Engineer_II_Channel_Data_Management_CDM_resume.pdf) · [Email](outputs/emails/Vendavo_Technical_Support_Engineer_II_Channel_Data_Management_CDM_cold_email.md) |
 | 2026-12-24 | **Vesta Innovations Inc.** | [Support Specialist](https://jobicy.com/jobs/170954-support-specialist) | USA | **80/100** | $85,000 - $115,000/yr | [Resume](outputs/resumes/Vesta_Innovations_Inc_Support_Specialist_resume.pdf) · [Email](outputs/emails/Vesta_Innovations_Inc_Support_Specialist_cold_email.md) |
 | 2026-12-24 | **Geotab** | [Technical Support Specialist - Bilingual Spanish](https://job-boards.greenhouse.io/geotab/jobs/5514011008) | Atlanta, Georgia - USA; Detroit, Michigan - USA; Las Vegas, Nevada - USA | **60/100** | Not specified | [Resume](outputs/resumes/Geotab_Technical_Support_Specialist_Bilingual_Spanish_resume.pdf) · [Email](outputs/emails/Geotab_Technical_Support_Specialist_Bilingual_Spanish_cold_email.md) |
 | 2026-12-24 | **Geotab** | [Technical Support Specialist - Bilingual French](https://job-boards.greenhouse.io/geotab/jobs/5514029008) | Atlanta, Georgia - USA; Detroit, Michigan - USA; Las Vegas, Nevada - USA | **60/100** | Not specified | [Resume](outputs/resumes/Geotab_Technical_Support_Specialist_Bilingual_French_resume.pdf) · [Email](outputs/emails/Geotab_Technical_Support_Specialist_Bilingual_French_cold_email.md) |
