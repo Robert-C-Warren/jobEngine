@@ -1,5 +1,5 @@
 # Daily Job Matches & ATS Tailored Applications
-**Generated:** 2026-12-26 18:02:26  
+**Generated:** 2026-12-27 18:28:09  
 **Profile:** Robert Warren | B2B SaaS Technical Support, Integration & Product Analyst -> Solutions Engineering  
 **Filtering:** 5-Pillar DNA Rubric (+20 each) | Anti-Helpdesk / Anti-AD / Anti-Hardware Trap Penalties (-50 each)  
 **Policy:** Fresh Matches Only (Unreported) | Max 2 Roles Per Company Cap  
@@ -28,5 +28,3 @@
 | 2026-12-24 | **Geotab** | [Technical Support Specialist - Bilingual French](https://job-boards.greenhouse.io/geotab/jobs/5514029008) | Atlanta, Georgia - USA; Detroit, Michigan - USA; Las Vegas, Nevada - USA | **60/100** | Not specified | [Resume](outputs/resumes/Geotab_Technical_Support_Specialist_Bilingual_French_resume.pdf) · [Email](outputs/emails/Geotab_Technical_Support_Specialist_Bilingual_French_cold_email.md) |
 | 2026-12-23 | **Dune** | [Solutions Engineer](https://jobicy.com/jobs/170850-solutions-engineer-7) | Europe,  USA | **60/100** | Not specified | [Resume](outputs/resumes/Dune_Solutions_Engineer_resume.pdf) · [Email](outputs/emails/Dune_Solutions_Engineer_cold_email.md) |
 | 2026-12-22 | **CrowdStrike** | [Technical Support Engineer - Windows OS (Remote, GBR)](https://weworkremotely.com/remote-jobs/crowdstrike-technical-support-engineer-windows-os-remote-gbr?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Remote (US) | **60/100** | Not specified | [Resume](outputs/resumes/CrowdStrike_Technical_Support_Engineer_Windows_OS_Remote_GBR_resume.pdf) · [Email](outputs/emails/CrowdStrike_Technical_Support_Engineer_Windows_OS_Remote_GBR_cold_email.md) |
-| 2026-12-19 | **Twilio** | [Technical Support Engineer 3](https://job-boards.greenhouse.io/twilio/jobs/8484656) | Remote - US | **80/100** | Not specified | [Resume](outputs/resumes/Twilio_Technical_Support_Engineer_3_resume.pdf) · [Email](outputs/emails/Twilio_Technical_Support_Engineer_3_cold_email.md) |
-| 2026-12-19 | **Supabase** | [Partner Solutions Engineer, AI Builder](https://jobs.ashbyhq.com/supabase/282d1dfb-b162-4ce4-a938-c4b2173230e0) | Remote, AMER | **60/100** | Not specified | [Resume](outputs/resumes/Supabase_Partner_Solutions_Engineer_AI_Builder_resume.pdf) · [Email](outputs/emails/Supabase_Partner_Solutions_Engineer_AI_Builder_cold_email.md) |
