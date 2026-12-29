@@ -1,5 +1,5 @@
 # Daily Job Matches & ATS Tailored Applications
-**Generated:** 2026-12-28 23:20:20  
+**Generated:** 2026-12-29 20:45:58  
 **Profile:** Robert Warren | B2B SaaS Technical Support, Integration & Product Analyst -> Solutions Engineering  
 **Filtering:** 5-Pillar DNA Rubric (+20 each) | Anti-Helpdesk / Anti-AD / Anti-Hardware Trap Penalties (-50 each)  
 **Policy:** Fresh Matches Only (Unreported) | Max 2 Roles Per Company Cap  
@@ -10,11 +10,20 @@
 
 | Rank | Company | Title | Location | Score | Salary Range | Tailored Assets |
 | :---: | :--- | :--- | :--- | :---: | :--- | :--- |
-| - | *No fresh unreported matches found today (>= 60)* | - | - | - | - | - |
+| 1 | **Oscar** | [Provider Data Operations Supervisor](https://jobicy.com/jobs/171955-provider-data-operations-supervisor) | USA | **60/100** | $66,777 - $85,000 per year | [Tailored PDF Resume](outputs/resumes/Oscar_Provider_Data_Operations_Supervisor_resume.pdf) · [Cold Email](outputs/emails/Oscar_Provider_Data_Operations_Supervisor_cold_email.md) |
 
 ---
 
 ## Detailed Role Breakdowns & Match Justifications
+
+### 1. Provider Data Operations Supervisor – Oscar
+- **Direct Application URL:** [https://jobicy.com/jobs/171955-provider-data-operations-supervisor](https://jobicy.com/jobs/171955-provider-data-operations-supervisor)
+- **Location:** USA
+- **Compensation:** $66,777 - $85,000 per year
+- **ATS Relevance Score:** **60 / 100**
+- **Match Justification:** DNA 2: Root-Cause Analysis & Log Triage (root-cause) (+20) | DNA 3: Database & SQL Interaction (sql) (+20) | DNA 4: Engineering & QA Escalation (Tier 2/3) (jira) (+20) | Location: US Remote Eligible
+- **Tailored PDF Resume:** [outputs/resumes/Oscar_Provider_Data_Operations_Supervisor_resume.pdf](outputs/resumes/Oscar_Provider_Data_Operations_Supervisor_resume.pdf)
+- **Cold Outreach Email:** [outputs/emails/Oscar_Provider_Data_Operations_Supervisor_cold_email.md](outputs/emails/Oscar_Provider_Data_Operations_Supervisor_cold_email.md)
 
 ---
 
